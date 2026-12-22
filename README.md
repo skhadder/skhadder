@@ -1,7 +1,9 @@
 # Hi, I’m Sarah ⋆. 𐙚 ˚
-I'm a Computer Science student at San José State University, graduating in Spring 2027, with a growing interest in product management, AI, and human-centered technology. I like working in the space between product and engineering, understanding why a feature matters as much as how to build it, and turning ambiguous problems into systems people actually use.
+I enjoy building AI agents and tools that take tedious work off people's plates. I've built products that translate AI research into actionable business insights, verify AI agent transactions and catch costly mistakes, and automate clinical preoperative assessments.
 
-I'm also a Cornell Tech Break Through Tech AI/ML Fellow. You'll find a mix of AI projects, client tools, and class work here as I keep exploring that intersection.
+I'm a Computer Science senior at SJSU and a Break Through Tech AI Fellow through Cornell Tech, graduating in Spring 2027.
+
+I'm looking for AI engineering roles where I can build intelligent systems that solve real-world problems and make complex workflows simpler.
 
 ## 📌 Key Projects
 
