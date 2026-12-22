@@ -30,7 +30,7 @@ As a Cornell Tech Break Through Tech AI/ML Fellow, I've spent the past year buil
 - Certification: Machine Learning Foundations
 
 ## 📌 Key Projects
-- **[tripwire](https://github.com/karan6705/tripwire)**: RAG pipeline for research-to-business insights (Python, LLMs)
+- **[tripwire](https://github.com/karan6705/tripwire)**: Confidence layer for your personal agents making payments
 - **[validate-iq](https://github.com/skhadder/validate-iq)**: AI-powered startup validation platform
 - **[https://github.com/skhadder/pre-anesthesia-testing]**: Pre-operative Evaluation System built for NorthBay Health
 - **[chores-app](https://github.com/skhadder/chores-app)**: Chore assignment system built for the Alpha Phi residence
