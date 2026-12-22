@@ -15,7 +15,7 @@ As a Cornell Tech Break Through Tech AI/ML Fellow, I've spent the past year buil
 `RAG` `LLM APIs` `MCP` `Embeddings` `ChromaDB` `Supervised Learning` `Retrieval Eval (Recall@k, MRR)`
 
 **Databases**
-`MySQL` `MongoDB` `Firebase` `Supabase`
+`MySQL` `Firebase` `Supabase`
 
 **Tools & platforms**
 `Git` `GitHub` `Linux` `Vercel` `Vitest` `Stripe API` `VS Code` `Cursor` `Claude Code` `Codex`
